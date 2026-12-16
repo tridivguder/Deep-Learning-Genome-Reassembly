@@ -1,0 +1,100 @@
+check,file,result,detail
+end_multiplicity_labels:small,nodes_labels.csv,IDENTICAL,56654 bytes
+end_multiplicity_labels:small,stdout,IDENTICAL,989 bytes
+end_multiplicity_labels:small,stderr,DIFFERENT,1 diff lines
+end_multiplicity_labels:em,nodes_labels.csv,MISSING,B=n A=n
+end_multiplicity_labels:em,stdout,IDENTICAL,351 bytes
+end_multiplicity_labels:em,stderr,DIFFERENT,3 diff lines
+homology_features:small,out.csv,IDENTICAL,132821 bytes
+homology_features:small,stdout,IDENTICAL,374 bytes
+homology_features:small,stderr,DIFFERENT,1 diff lines
+homology_features:hf,out.csv,IDENTICAL,1753 bytes
+homology_features:hf,stdout,IDENTICAL,358 bytes
+homology_features:hf,stderr,DIFFERENT,1 diff lines
+cut_ml,candidates_scored.csv,IDENTICAL,90222 bytes
+cut_ml,mlcut_t0.02.fa,IDENTICAL,264126 bytes
+cut_ml,mlcut_t0.05.fa,IDENTICAL,264064 bytes
+cut_ml,mlcut_t0.1.fa,IDENTICAL,264020 bytes
+cut_ml,mlcut_t0.2.fa,IDENTICAL,264020 bytes
+cut_ml,mlcut_t0.3.fa,IDENTICAL,264005 bytes
+cut_ml,mlcut_t0.5.fa,IDENTICAL,263990 bytes
+cut_ml,mlcut_t0.7.fa,IDENTICAL,263960 bytes
+cut_ml,oracle_cut.fa,IDENTICAL,263826 bytes
+cut_ml,stdout,IDENTICAL,1119 bytes
+cut_ml,stderr,DIFFERENT,2 diff lines
+cut_ml:kmer_block,uk/uc_arrays,IDENTICAL,510574 distinct 21-mers
+cut_ablation,stdout,IDENTICAL,1205 bytes
+frontier_summary:fs,frontier_table.csv,DIFFERENT,6 diff lines
+frontier_summary:fs,stdout,DIFFERENT,6 diff lines
+frontier_summary:fs,frontier.png,IDENTICAL,58571 bytes
+frontier_summary:dotted,frontier_table.csv,IDENTICAL,113 bytes
+frontier_summary:dotted,stdout,IDENTICAL,352 bytes
+frontier_summary:dotted,frontier.png,IDENTICAL,54723 bytes
+repeat_aware_walker:greedy,contigs.fa,IDENTICAL,2004060 bytes
+repeat_aware_walker:greedy,stdout,DIFFERENT,1 diff lines
+repeat_aware_walker:pred,contigs.fa,IDENTICAL,2059584 bytes
+repeat_aware_walker:pred,paths,IDENTICAL,18749 bytes
+repeat_aware_walker:pred,stdout,DIFFERENT,1 diff lines
+diagnose_misassemblies,breakpoints.csv,IDENTICAL,6426 bytes
+diagnose_misassemblies,summary.csv,IDENTICAL,211 bytes
+diagnose_misassemblies,stdout,IDENTICAL,1067 bytes
+read_support_features:BB_vs_AA,out.csv,DIFFERENT,584 diff lines
+read_support_features:BB_vs_AA,stdout,IDENTICAL,788 bytes
+contig_window_support:BB_vs_AA,out.csv,IDENTICAL,3436040 bytes
+contig_window_support:BB_vs_AA,stdout,IDENTICAL,294 bytes
+read_support_features:BB_vs_AB,out.csv,DIFFERENT,528 diff lines
+read_support_features:BB_vs_AB,stdout,IDENTICAL,788 bytes
+contig_window_support:BB_vs_AB,out.csv,IDENTICAL,3436040 bytes
+contig_window_support:BB_vs_AB,stdout,IDENTICAL,294 bytes
+contig_window_support,tmpdir_left_behind,B:window_tmp  A:,AFTER removes its per-pid tmp dir
+edge_model,out.csv,IDENTICAL,63542 bytes
+edge_model,stdout,IDENTICAL,701 bytes
+xfer_cut,xfer_raw_t0.3.fa,IDENTICAL,263960 bytes
+xfer_cut,xfer_raw_t0.5.fa,IDENTICAL,263960 bytes
+xfer_cut,xfer_raw_t0.7.fa,IDENTICAL,263960 bytes
+xfer_cut,xfer_rel_t0.3.fa,IDENTICAL,263960 bytes
+xfer_cut,xfer_rel_t0.5.fa,IDENTICAL,263960 bytes
+xfer_cut,xfer_rel_t0.7.fa,IDENTICAL,263960 bytes
+xfer_cut,stdout,IDENTICAL,273 bytes
+support_features_gbm,stdout,DIFFERENT,3 diff lines
+gbm_cv_preds,gbm_preds.csv,IDENTICAL,79533 bytes
+gbm_cv_preds,gbm_summary.json,IDENTICAL,1530 bytes
+gbm_cv_preds,stdout,DIFFERENT,2 diff lines
+cut_ml_seed:SEED=0,candidates_scored.csv,IDENTICAL,90222 bytes
+cut_ml_seed:SEED=0,mlcut_t0.02.fa,IDENTICAL,264126 bytes
+cut_ml_seed:SEED=0,mlcut_t0.05.fa,IDENTICAL,264064 bytes
+cut_ml_seed:SEED=0,mlcut_t0.1.fa,IDENTICAL,264020 bytes
+cut_ml_seed:SEED=0,mlcut_t0.2.fa,IDENTICAL,264020 bytes
+cut_ml_seed:SEED=0,mlcut_t0.3.fa,IDENTICAL,264005 bytes
+cut_ml_seed:SEED=0,mlcut_t0.5.fa,IDENTICAL,263990 bytes
+cut_ml_seed:SEED=0,mlcut_t0.7.fa,IDENTICAL,263960 bytes
+cut_ml_seed:SEED=0,oracle_cut.fa,IDENTICAL,263826 bytes
+cut_ml_seed:SEED=0,stdout,IDENTICAL,1119 bytes
+cut_ml_seed:SEED=3,candidates_scored.csv,IDENTICAL,90222 bytes
+cut_ml_seed:SEED=3,mlcut_t0.02.fa,IDENTICAL,264126 bytes
+cut_ml_seed:SEED=3,mlcut_t0.05.fa,IDENTICAL,264064 bytes
+cut_ml_seed:SEED=3,mlcut_t0.1.fa,IDENTICAL,264020 bytes
+cut_ml_seed:SEED=3,mlcut_t0.2.fa,IDENTICAL,264020 bytes
+cut_ml_seed:SEED=3,mlcut_t0.3.fa,IDENTICAL,264005 bytes
+cut_ml_seed:SEED=3,mlcut_t0.5.fa,IDENTICAL,263990 bytes
+cut_ml_seed:SEED=3,mlcut_t0.7.fa,IDENTICAL,263960 bytes
+cut_ml_seed:SEED=3,oracle_cut.fa,IDENTICAL,263826 bytes
+cut_ml_seed:SEED=3,stdout,IDENTICAL,1119 bytes
+train_gnn(mlp; torch_geometric stubbed),tg_g1_X_mlp_seed0.json,IDENTICAL,689 chars after renaming the version tag
+train_gnn(mlp; torch_geometric stubbed),stdout (tag-normalised; 'took Xs' timing lines dropped),IDENTICAL,0 differing lines
+cv_fast(mlp; torch_geometric stubbed),tg_g1_X_cv_mlp_base_preds.csv,IDENTICAL,74026 chars after renaming the version tag
+cv_fast(mlp; torch_geometric stubbed),tg_g1_X_cv_mlp_base_summary.json,IDENTICAL,2478 chars after renaming the version tag
+cv_fast(mlp; torch_geometric stubbed),stdout (tag-normalised; 'took Xs' timing lines dropped),IDENTICAL,0 differing lines
+transfer_fast(mlp; torch_geometric stubbed),tg_g2_X_xfer_tg_g1_X_norm_mlp_base_preds.csv,IDENTICAL,73909 chars after renaming the version tag
+transfer_fast(mlp; torch_geometric stubbed),tg_g2_X_xfer_tg_g1_X_raw_mlp_base_preds.csv,IDENTICAL,73909 chars after renaming the version tag
+transfer_fast(mlp; torch_geometric stubbed),xfer_model_tg_g1_X_base_fold0.pt,IDENTICAL,tensor-equal state
+transfer_fast(mlp; torch_geometric stubbed),xfer_model_tg_g1_X_base_fold1.pt,IDENTICAL,tensor-equal state
+transfer_fast(mlp; torch_geometric stubbed),xfer_model_tg_g1_X_base_fold2.pt,IDENTICAL,tensor-equal state
+transfer_fast(mlp; torch_geometric stubbed),xfer_model_tg_g1_X_base_fold3.pt,IDENTICAL,tensor-equal state
+transfer_fast(mlp; torch_geometric stubbed),xfer_model_tg_g1_X_base_fold4.pt,IDENTICAL,tensor-equal state
+transfer_fast(mlp; torch_geometric stubbed),xfer_tg_g1_X_mlp_base_raw-norm_tg_g2_X_summary.json,IDENTICAL,5360 chars after renaming the version tag
+transfer_fast(mlp; torch_geometric stubbed),stdout (tag-normalised; 'took Xs' timing lines dropped),IDENTICAL_EXCEPT_TIMING,"only the elapsed-seconds field of 2 'in-depth sanity' lines differs (4s/3s, 0s/1s)"
+transfer_predictions(mlp; torch_geometric stubbed),tg_g2_X_xfer_tg_g1_X_norm_mlp_base_preds.csv,IDENTICAL,74085 chars after renaming the version tag
+transfer_predictions(mlp; torch_geometric stubbed),tg_g2_X_xfer_tg_g1_X_raw_mlp_base_preds.csv,IDENTICAL,74085 chars after renaming the version tag
+transfer_predictions(mlp; torch_geometric stubbed),xfer_tg_g1_X_mlp_base_raw-norm_tg_g2_X_summary.json,IDENTICAL,5358 chars after renaming the version tag
+transfer_predictions(mlp; torch_geometric stubbed),stdout (tag-normalised; 'took Xs' timing lines dropped),IDENTICAL_EXCEPT_TIMING,sed-normalised diff empty; differences were version tags/timing only

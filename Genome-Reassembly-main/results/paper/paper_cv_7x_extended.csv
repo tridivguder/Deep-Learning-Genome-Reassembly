@@ -1,0 +1,2 @@
+model,n,accuracy,balanced_acc,precision_repeat,recall_repeat (sensitivity),specificity (unique recall),NPV (unique precision),F1_repeat,F1_unique,FPR,FNR,kappa,MCC,AUROC,AUPRC_repeat,TN,FP,FN,TP
+"GraphSAGE (7x, base features)",317586,0.7322,0.7667,0.9327,0.5991,0.9343,0.6053,0.7296,0.7347,0.0657,0.4009,0.4881,0.5358,0.8185,0.8962,117776,8276,76783,114751

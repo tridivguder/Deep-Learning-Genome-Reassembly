@@ -1,0 +1,22 @@
+# Conda env "gnn": node/edge classifiers, corrector (cut_ml.py), walker, evaluation scripts.
+# Create:  conda env create -f envs/gnn.yml     Activate:  conda activate gnn
+#
+# Python and the numeric libraries are unpinned: the docs do not state versions.
+#
+# GPU builds differ: the conda "pytorch" package here is the CPU build. On a CUDA machine install the
+# CUDA build from https://pytorch.org instead (and match pytorch_geometric to it). Do not mix pip and conda torch.
+# Colab (T4) is different: it uses pip install torch_geometric on top of its preinstalled torch.
+# Verify that the pytorch_geometric package name resolves on conda-forge before relying on this file.
+name: gnn
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python
+  - numpy
+  - pandas
+  - scikit-learn
+  - scipy
+  - matplotlib
+  - pytorch
+  - pytorch_geometric

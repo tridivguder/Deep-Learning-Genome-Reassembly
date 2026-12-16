@@ -1,0 +1,39 @@
+# data and big intermediate files stay out of git (share them via Drive / Hugging Face / a release)
+data/
+work/
+*.fastq
+*.fq
+*.fasta
+*.fa
+*.fa.gz
+*.gz
+*.tar.gz
+*.zip
+*.paf
+*.kmc_pre
+*.kmc_suf
+*.bam
+*.bai
+*.sam
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.vhdx
+rmsk*.txt
+reads*.txt
+# logs and windows junk
+*.log
+logs/
+*:Zone.Identifier
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# compiled binaries
+kmer_count
+read_support
+# secrets
+.env
+*token*

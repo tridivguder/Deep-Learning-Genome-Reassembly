@@ -1,0 +1,15 @@
+# Conda env "quast": QUAST assembly evaluation (quast.py --min-contig 100 --fast -r genome.fasta).
+# Create:  conda env create -f envs/quast.yml     Activate:  conda activate quast
+#
+# Version not pinned: the docs do not state one.
+# numpy, pandas and matplotlib are included because some scripts run Python summarizers after activating quast
+# (for example frontier_summary.py in scripts/run_frontier.sh, and summarize_tradeoff.py).
+name: quast
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - quast
+  - numpy
+  - pandas
+  - matplotlib

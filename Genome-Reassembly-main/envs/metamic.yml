@@ -1,0 +1,23 @@
+# Conda env "metamic": metaMIC contig correction and its bwa/samtools/jellyfish steps.
+# Create:  conda env create -f envs/metamic.yml     Activate:  conda activate metamic
+#
+# Pins below are the versions the project docs state. Do not loosen them:
+#   python 3.8: metaMIC runs in its own Python 3.8 env.
+#   pandas 1.3.5: pandas 2.x silently breaks metaMIC's feature step (no error is raised).
+#   kmer-jellyfish 2.3.1 (the bioconda package name is kmer-jellyfish, not jellyfish).
+#   bwa 0.7.17 and samtools 1.9 as used in src/metamic/run_metamic.sh.
+# Manual step (not done by this file): the MEGAHIT model must be extracted by hand for metaMIC.
+# Known quirk: --st 0.0 in metaMIC is treated as "unset".
+# The "metamic" package name below is unverified; if conda cannot find it, install metaMIC from its repository
+# into this env with pip.
+name: metamic
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.8
+  - pandas=1.3.5
+  - kmer-jellyfish=2.3.1
+  - bwa=0.7.17
+  - samtools=1.9
+  - metamic

@@ -1,0 +1,53 @@
+component,metric,before,after,change_pct
+end_multiplicity_labels (small),wall s,4.799,4.058,-15.440716816003343
+end_multiplicity_labels (small),peak RSS MiB,182.7,172.7,-5.473453749315818
+end_multiplicity_labels (mid),wall s,11.446,8.302,-27.46811113052595
+end_multiplicity_labels (mid),peak RSS MiB,898.5,369.0,-58.931552587646074
+homology_features (small),wall s,3.496,3.358,-3.9473684210526288
+homology_features (small),peak RSS MiB,378.6,230.0,-39.24986793449551
+homology_features (mid),wall s,36.36,31.583,-13.138063806380641
+homology_features (mid),peak RSS MiB,4495.8,2339.1,-47.97144001067664
+cut_ml_kmer_block (small),wall s,1.905,0.943,-50.498687664041995
+cut_ml_kmer_block (small),peak RSS MiB,259.4,139.4,-46.260601387818035
+cut_ml_kmer_block (mid),wall s,14.676,6.813,-53.57726901062961
+cut_ml_kmer_block (mid),peak RSS MiB,2160.1,775.2,-64.11277255682607
+contig_window_support (own binary each),wall s,5.211,2.984,-42.73651890232202
+contig_window_support (same BEFORE binary),wall s,5.211,4.086,-21.588946459412778
+contig_window_support (python process),peak RSS MiB,136.5,136.5,0.0
+read_support_features (own binary each),wall s,6.817,5.325,-21.88646031978876
+read_support_features (same BEFORE binary),wall s,6.817,7.49,9.872377878832332
+read_support_features (python process),peak RSS MiB,166.1,166.0,-0.06020469596628195
+"read_support.c 700k reads, AFTER --threads 1 vs BEFORE (1 thread)",wall s,14.088,6.694,-52.48438387279955
+"read_support.c 700k reads, AFTER --threads 2 vs BEFORE (1 thread)",wall s,14.088,3.422,-75.70982396365702
+"read_support.c 700k reads, AFTER --threads 4 vs BEFORE (1 thread)",wall s,14.088,2.211,-84.30579216354343
+"read_support.c 700k reads, AFTER --threads 8 vs BEFORE (1 thread)",wall s,14.088,1.485,-89.45911413969336
+read_support.c,peak RSS MiB (B vs A t=8),5.1,56.2,1001.9607843137255
+kmer_count serial T=1,wall s,13.415,13.528,0.8423406634364616
+kmer_count shared T=1,wall s,14.5,13.902,-4.124137931034488
+kmer_count shared T=2,wall s,10.632,10.485,-1.382618510158016
+kmer_count shared T=4,wall s,9.534,9.321,-2.2341095028319797
+kmer_count shared T=8,wall s,9.125,9.35,2.4657534246575303
+kmer_count private T=1,wall s,19.841,19.715,-0.6350486366614647
+kmer_count private T=2,wall s,15.005,15.538,3.552149283572139
+kmer_count private T=4,wall s,11.629,11.64,0.09459110843581571
+kmer_count private T=8,wall s,10.776,10.367,-3.79547141796584
+kmer_count partitioned T=1,wall s,14.336,14.474,0.9626116071428564
+kmer_count partitioned T=2,wall s,12.264,12.541,2.258643183300726
+kmer_count partitioned T=4,wall s,11.472,11.509,0.3225244072524478
+kmer_count partitioned T=8,wall s,12.226,12.259,0.2699165712416119
+kmer_count partitioned2 (AFTER) vs shared (BEFORE) T=1,wall s,14.5,13.416,-7.475862068965514
+kmer_count shared+oio (AFTER) vs shared (BEFORE) T=1,wall s,14.5,13.426,-7.406896551724136
+kmer_count partitioned2+oio (AFTER) vs shared (BEFORE) T=1,wall s,14.5,13.638,-5.944827586206897
+kmer_count partitioned2 (AFTER) vs shared (BEFORE) T=2,wall s,10.632,11.041,3.8468773513920307
+kmer_count shared+oio (AFTER) vs shared (BEFORE) T=2,wall s,10.632,8.636,-18.773513920240788
+kmer_count partitioned2+oio (AFTER) vs shared (BEFORE) T=2,wall s,10.632,10.474,-1.486079759217452
+kmer_count partitioned2 (AFTER) vs shared (BEFORE) T=4,wall s,9.534,9.736,2.1187329557373604
+kmer_count shared+oio (AFTER) vs shared (BEFORE) T=4,wall s,9.534,8.319,-12.743864065449966
+kmer_count partitioned2+oio (AFTER) vs shared (BEFORE) T=4,wall s,9.534,9.483,-0.5349276274386423
+kmer_count partitioned2 (AFTER) vs shared (BEFORE) T=8,wall s,9.125,9.388,2.8821917808219166
+kmer_count shared+oio (AFTER) vs shared (BEFORE) T=8,wall s,9.125,8.246,-9.63287671232876
+kmer_count partitioned2+oio (AFTER) vs shared (BEFORE) T=8,wall s,9.125,9.365,2.6301369863013724
+kmer_count best config (B: shared T=8; A: shared+oio T=8),wall s,9.125,8.246,-9.63287671232876
+kmer_count serial+oio (AFTER) vs serial (BEFORE) T=1,wall s,13.415,9.397,-29.95
+kmer_count partitioned2 (AFTER) vs partitioned (BEFORE) T=8,t_count s (program-reported),3.946,1.258,-68.12
+kmer_count partitioned2 (AFTER) vs shared (BEFORE) T=8,t_count s (program-reported),1.046,1.258,20.27

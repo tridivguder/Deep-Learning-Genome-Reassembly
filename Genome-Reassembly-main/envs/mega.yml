@@ -1,0 +1,10 @@
+# Conda env "mega": MEGAHIT assembler (multi-k contigs, k-list 31 for the cleaned graph).
+# Create:  conda env create -f envs/mega.yml     Activate:  conda activate mega
+#
+# Version not pinned: the docs do not state one.
+name: mega
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - megahit

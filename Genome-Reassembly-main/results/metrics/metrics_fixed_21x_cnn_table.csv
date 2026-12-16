@@ -1,0 +1,2 @@
+model,n,repeat_share,accuracy,balanced_acc,repeat_P,repeat_R,repeat_F1,unique_P,unique_R,unique_F1,macro_P,macro_R,macro_F1,MCC,MCC_fold_mean,MCC_fold_std,AUROC,AUPRC_repeat,TN,FP,FN,TP
+CNN,45549,0.754,0.7855,0.7876,0.9202,0.7835,0.8464,0.5439,0.7916,0.6448,0.7321,0.7876,0.7456,0.5167,0.5167,,0.8716,0.9571,8868,2334,7435,26912

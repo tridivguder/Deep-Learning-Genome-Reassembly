@@ -1,0 +1,2 @@
+model,n,repeat_share,accuracy,balanced_acc,repeat_P,repeat_R,repeat_F1,unique_P,unique_R,unique_F1,macro_P,macro_R,macro_F1,MCC,MCC_fold_mean,MCC_fold_std,AUROC,AUPRC_repeat,TN,FP,FN,TP
+"GraphSAGE (7x, base features)",317586,0.603,0.7322,0.7667,0.9327,0.5991,0.7296,0.6053,0.9343,0.7347,0.769,0.7667,0.7321,0.5358,0.5348,0.0183,0.8185,0.8962,117776,8276,76783,114751

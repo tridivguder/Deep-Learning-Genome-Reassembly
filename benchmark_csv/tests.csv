@@ -1,0 +1,6 @@
+check,tree,passed,failed,note
+tests/test_common.py,AFTER,1442,0,"exit 0; 'test_common: all 1442 checks passed' (BEFORE has no tests/)"
+py_compile (all .py),BEFORE,50,0,
+py_compile (all .py),AFTER,69,0,
+bash -n (all .sh),BEFORE,44,0,
+bash -n (all .sh),AFTER,54,0,

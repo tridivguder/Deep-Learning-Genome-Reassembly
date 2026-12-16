@@ -1,0 +1,17 @@
+# Conda env "base_tools": external command-line tools for graph building and alignment.
+# Create:  conda env create -f envs/base_tools.yml     Activate:  conda activate base_tools
+#
+# bcalm: BCALM2 unitig de Bruijn graph (k = 31), run by scripts/run_42x_bcalm.sh and run_tool_scaling.sh.
+# minimap2: alignment of contigs/unitigs to genome.fasta (labels, QUAST-like PAF, cut_ml.py, diagnose).
+# samtools: listed because it is used in the pipeline; the pinned 1.9 version for metaMIC lives in envs/metamic.yml.
+# No versions are pinned here: the docs do not state versions for these three tools.
+# Note: several scripts call minimap2 or bcalm after activating gnn, not base_tools. Either put these tools
+# on the PATH of the env you run in, or activate base_tools first.
+name: base_tools
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bcalm
+  - minimap2
+  - samtools
